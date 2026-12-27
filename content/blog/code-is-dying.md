@@ -2,7 +2,6 @@
 title: Programming is dying - do I actually care?
 date: '2026-12-27'
 description: 'Should you actually give a shit about the death of coding?'
-draft: true
 ---
 
 I'll admit I've felt some unease about the direction of programming and software engineering with the rise of AI. Selfishly about myself. I've even written some unpublished posts on things like the shortage of computer RAM for personal use. How OpenAI thinks everyone should just give up their personal computers and give them all to the collective. Does my degree I worked so hard for mean anything now that anyone can fire up their coding agent of choice and spit out apps, frameworks and tools at lightning speed? There's been more than a few articles floating around for a while now about "The death of software", "The death of engineering", "The death of _name anything here_".
